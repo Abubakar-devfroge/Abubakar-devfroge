@@ -1,6 +1,7 @@
 ### Abubakar Kitheka
 
-Deeply interested in the **BEAM ecosystem**—building fault-tolerant backends, hardware telemetry, and B2B software with Elixir, Phoenix, and Ash, alongside modern web interfaces in SvelteKit. Leading [Lockkin Labs](https://lockkin.tech/) in Nairobi.
+Deeply interested in the **BEAM ecosystem**—building fault-tolerant backends and software with Elixir. 
+Technical Lead at Codecraft.
 
 <p align="left">
   <img src="https://img.shields.io/badge/Elixir-4B275F?style=flat-square&logo=elixir&logoColor=white" alt="Elixir" />
