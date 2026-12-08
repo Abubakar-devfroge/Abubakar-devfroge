@@ -1,6 +1,6 @@
 ### Abubakar Kitheka
 
-Deeply interested in the **BEAM ecosystem**—building fault-tolerant backends and software with Elixir. 
+Deeply interested in the **BEAM ecosystem**—building fault-tolerant backends and software with Elixir.  
 Technical Lead at Codecraft.
 
 <p align="left">
@@ -15,3 +15,6 @@ Technical Lead at Codecraft.
 </p>
 
 [abubakarkitheka.me](https://abubakarkitheka.me/) · `abubakar@abubakarkitheka.me`
+
+> *"Make it work, then make it beautiful, then if you really, really have to, make it fast."*  
+> — **Joe Armstrong** *(Co-creator of Erlang & the BEAM)*
