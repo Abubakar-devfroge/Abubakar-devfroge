@@ -17,4 +17,4 @@ Technical Lead at Codecraft.
 [abubakarkitheka.me](https://abubakarkitheka.me/) · `abubakar@abubakarkitheka.me`
 
 > *"Make it work, then make it beautiful, then if you really, really have to, make it fast."*  
-> — **Joe Armstrong** *(Co-creator of Erlang & the BEAM)*
+> — **Joe Armstrong** *(Creator of Erlang & the BEAM)*
